@@ -1,0 +1,54 @@
+1. Data Ingestion
+-	Input:  Cybersecurity Intrusion (Simulated Network ) Dataset
+-	https://www.kaggle.com/datasets/smmmmmmmmmmmm/cybersecurity-intrusion-simulated-network 
+-	Load into Pandas DataFrame.
+
+2. Preprocessing
+-	Handle missing values (drop or impute).
+-	Labels encode categorical variables.
+-	Standardize numeric features.
+-	Apply SMOTE if data is imbalanced.
+
+3. Simulations
+-	PSCAD
+-	Cyber threat data Generation
+
+4. Optimization and hyper parameter tuning
+
+5. Splitting the Dataset
+
+6. Model Training
+-	Baseline Models 
+-	CNN
+-	LSTM
+-	Custom Transformer Encoder Model
+-	Extension: 
+-	Hybrid model of DL (Combining of different individual models)
+6. Evaluation
+
+-	Evaluate on test set using:
+		Accuracy, Precision, Recall, F1-score.
+		Confusion matrix to see false positives & negatives.
+-	XAI : LIME & SHAP
+
+7. Save Artifacts
+
+-	Save the best performing model.
+-	Save StandardScaler & LabelEncoder for Flask preprocessing.
+
+8. Flask Web App
+
+-	Frontend (HTML & CSS):
+		Input form for  features.
+-	Backend (Flask):
+		Load saved model.
+		Preprocess incoming features.
+		Predict software defects .
+-	Return result to user.
+
+Extension: 
+
+-	In the base paper the author mentioned using the Cybersecurity Intrusion dataset for analysis and predicting Intrusion using different DL models. 
+-	As extension we applied ensemble model of Hybrid model for analysis the data for all feature reduction techniques,
+-	Additionally, we integrated Explainable AI techniques, specifically LIME and SHAP, to provide clear insights into feature importance, thereby enhancing model interpretability and supporting more informed and transparent clinical decision-making.
+-	Along with this extension we used Flask Framework for UI for user provides input for prediction using trained models for dataset
